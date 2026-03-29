@@ -1,0 +1,2 @@
+hi, this file is for forwarding to another peer.
+to send this, simply type "/tmp/user share /somefile.txt" on the terminal
